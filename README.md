@@ -74,9 +74,3 @@ Yes, worth taking one. Tomorrow in London expect light rain, highs near
 - `weather_tools.py` - the two tools the agent can call, with the
   OpenWeatherMap primary path and the wttr.in fallback.
 - `requirements.txt`, `.env.example`, `.gitignore`.
-
----
-
-ملاحظة سريعة بالعربي: المشروع ده Agent بيسأله عن حالة الجو بالطبيعي، وهو بيقرر
-ينده على أنهي API، يجيب البيانات، ويرد عليك بإجابة مفهومة. شغال حتى من غير مفتاح
-طقس (بيستخدم wttr.in)، بس محتاج مفتاح OpenAI في ملف `.env`.
